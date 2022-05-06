@@ -1,0 +1,10 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes: []
+  m_configObjects:
+    com.unity.mars-ar-foundation-providers.xr_subsystem_settings: {fileID: 11400000, guid: d797e0c4572d8204eaf2db4ecd2d72eb, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 6d0660db2bce69a459675c626bcf9ed6, type: 2}
