@@ -1,0 +1,1531 @@
+Using pre-set license
+Built from '2020.3/staging' branch; Version is '2020.3.22f1 (e1a7f79fd887) revision 14788599'; Using compiler version '192528614'; Build Type 'Release'
+OS: 'Windows 10 Home Single Language; OS build 22000.613; Version 2009; 64bit' Language: 'en' Physical Memory: 14249 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 0
+
+COMMAND LINE ARGUMENTS:
+D:\Program Files\Unity Hub\2020.3.22f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker7
+-projectPath
+D:/steph/Documents/Github/Unity-Mars/Unity Mars
+-logFile
+Logs/AssetImportWorker7.log
+-srvPort
+58730
+Successfully changed project path to: D:/steph/Documents/Github/Unity-Mars/Unity Mars
+D:/steph/Documents/Github/Unity-Mars/Unity Mars
+Using Asset Import Pipeline V2.
+Refreshing native plugins compatible for Editor in 196.22 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 2020.3.22f1 (e1a7f79fd887)
+[Subsystems] Discovering subsystems at path D:/Program Files/Unity Hub/2020.3.22f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path D:/steph/Documents/Github/Unity-Mars/Unity Mars/Assets
+GfxDevice: creating device client; threaded=0
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: AMD Radeon(TM) RX Vega 10 Graphics (ID=0x15d8)
+    Vendor:   
+    VRAM:     7124 MB
+    Driver:   30.0.14023.7007
+Initialize mono
+Mono path[0] = 'D:/Program Files/Unity Hub/2020.3.22f1/Editor/Data/Managed'
+Mono path[1] = 'D:/Program Files/Unity Hub/2020.3.22f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit'
+Mono config path = 'D:/Program Files/Unity Hub/2020.3.22f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56348
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: D:/Program Files/Unity Hub/2020.3.22f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.002466 seconds.
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 177.39 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  9.325 seconds
+Domain Reload Profiling:
+	ReloadAssembly (9326ms)
+		BeginReloadAssembly (147ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (0ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (1ms)
+		EndReloadAssembly (1405ms)
+			LoadAssemblies (147ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (434ms)
+			ReleaseScriptCaches (0ms)
+			RebuildScriptCaches (116ms)
+			SetupLoadedEditorAssemblies (613ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (12ms)
+				SetLoadedEditorAssemblies (1ms)
+				RefreshPlugins (178ms)
+				BeforeProcessingInitializeOnLoad (50ms)
+				ProcessInitializeOnLoadAttributes (279ms)
+				ProcessInitializeOnLoadMethodAttributes (93ms)
+				AfterProcessingInitializeOnLoad (0ms)
+				EditorAssembliesLoaded (1ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (0ms)
+Platform modules already initialized, skipping
+Registering precompiled user dll's ...
+Registered in 0.023373 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 1.91 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in 10.038 seconds
+Domain Reload Profiling:
+	ReloadAssembly (10041ms)
+		BeginReloadAssembly (470ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (15ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (46ms)
+		EndReloadAssembly (9435ms)
+			LoadAssemblies (1736ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (1092ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (219ms)
+			SetupLoadedEditorAssemblies (6196ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (16ms)
+				SetLoadedEditorAssemblies (1ms)
+				RefreshPlugins (2ms)
+				BeforeProcessingInitializeOnLoad (421ms)
+				ProcessInitializeOnLoadAttributes (5352ms)
+				ProcessInitializeOnLoadMethodAttributes (397ms)
+				AfterProcessingInitializeOnLoad (5ms)
+				EditorAssembliesLoaded (1ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (20ms)
+Platform modules already initialized, skipping
+========================================================================
+Worker process is ready to serve import requests
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.35 seconds
+Refreshing native plugins compatible for Editor in 2.08 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3827 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 154.0 MB.
+System memory in use after: 153.4 MB.
+
+Unloading 39 unused Assets to reduce memory usage. Loaded Objects now: 4250.
+Total: 41.733800 ms (FindLiveObjects: 0.675000 ms CreateObjectMapping: 0.264800 ms MarkObjects: 39.654100 ms  DeleteObjects: 1.136300 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Import Request.
+  path: Assets/UnityXRContent/MARS/Templates/Platformer/Textures/Crystal_D.png
+  artifactKey: Guid(11c2f89ffd3be564d972209fbc8fad86) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/Templates/Platformer/Textures/Crystal_D.png using Guid(11c2f89ffd3be564d972209fbc8fad86) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6530161a24d84004014b2a09e3680da6') in 0.232755 seconds 
+  Import took 0.247830 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000402 seconds.
+  path: Assets/UnityXRContent/MARS/Templates/Platformer/Prefab/Green Crystal.prefab
+  artifactKey: Guid(0cf76a56348cb70439984cd4cbf54b8c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/Templates/Platformer/Prefab/Green Crystal.prefab using Guid(0cf76a56348cb70439984cd4cbf54b8c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7da504eda1b0d6f058f58c666894aaae') in 0.430240 seconds 
+  Import took 0.446431 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000378 seconds.
+  path: Assets/UnityXRContent/MARS/Templates/Platformer/Textures/Crystal_E.png
+  artifactKey: Guid(97d465e4c1d5785478eb4b191c346784) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/Templates/Platformer/Textures/Crystal_E.png using Guid(97d465e4c1d5785478eb4b191c346784) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f666fdc4b6271636ff45e2cfc8e65bd2') in 0.038004 seconds 
+  Import took 0.053559 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 33.326267 seconds.
+  path: Assets/UnityXRContent/MARS/Templates/Platformer/Prefab/Green Crystal.prefab
+  artifactKey: Guid(0cf76a56348cb70439984cd4cbf54b8c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/Templates/Platformer/Prefab/Green Crystal.prefab using Guid(0cf76a56348cb70439984cd4cbf54b8c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd4947225ad3495dd670390b925b4f0f9') in 0.037955 seconds 
+  Import took 0.055920 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 15.719683 seconds.
+  path: Assets/UnityXRContent/MARS/Templates/Platformer/Prefab/Crystal.prefab
+  artifactKey: Guid(c3002fcf84dd76845ad5d18c3787cd25) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/Templates/Platformer/Prefab/Crystal.prefab using Guid(c3002fcf84dd76845ad5d18c3787cd25) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4d364edc02ce4486ba9c10bc12a854c2') in 0.043292 seconds 
+  Import took 0.058641 seconds .
+
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.817248 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 2.03 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  8.029 seconds
+Domain Reload Profiling:
+	ReloadAssembly (8083ms)
+		BeginReloadAssembly (2398ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (379ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (1ms)
+			CreateAndSetChildDomain (1377ms)
+		EndReloadAssembly (5457ms)
+			LoadAssemblies (516ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (1061ms)
+			ReleaseScriptCaches (2ms)
+			RebuildScriptCaches (168ms)
+			SetupLoadedEditorAssemblies (3506ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (14ms)
+				SetLoadedEditorAssemblies (1ms)
+				RefreshPlugins (2ms)
+				BeforeProcessingInitializeOnLoad (329ms)
+				ProcessInitializeOnLoadAttributes (2951ms)
+				ProcessInitializeOnLoadMethodAttributes (201ms)
+				AfterProcessingInitializeOnLoad (5ms)
+				EditorAssembliesLoaded (1ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (26ms)
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 1.51 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3798 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 154.6 MB.
+System memory in use after: 154.0 MB.
+
+Unloading 33 unused Assets to reduce memory usage. Loaded Objects now: 4264.
+Total: 48.046700 ms (FindLiveObjects: 0.848900 ms CreateObjectMapping: 0.378100 ms MarkObjects: 45.541700 ms  DeleteObjects: 1.272100 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Import Request.
+  Time since last request: 35889.724419 seconds.
+  path: Assets/UnityXRContent/MARS/Templates/Platformer/Prefab/UnitE_IdleTest.prefab
+  artifactKey: Guid(eb7df4ec5be3c0f4091061362fc05127) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/Templates/Platformer/Prefab/UnitE_IdleTest.prefab using Guid(eb7df4ec5be3c0f4091061362fc05127) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3a2f842f7be696e0ecd39afdf5da0c7d') in 1.726433 seconds 
+  Import took 1.743954 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 2715.499638 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Common/Models/Container_12in_CN001.fbx
+  artifactKey: Guid(a01dbc5a38cddb94a8c2e361a47208c5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Common/Models/Container_12in_CN001.fbx using Guid(a01dbc5a38cddb94a8c2e361a47208c5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '434bd9037e2c347ba39f3320e562dd69') in 1.292773 seconds 
+  Import took 1.329864 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000551 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Office/Models/Couch_101in_OF001.fbx
+  artifactKey: Guid(e32e752b37bdd3143b1d8270d872d796) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Office/Models/Couch_101in_OF001.fbx using Guid(e32e752b37bdd3143b1d8270d872d796) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8fa3c6934993d7f2544c44a02d01c17d') in 0.173445 seconds 
+  Import took 0.189805 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000489 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Office/Models/Desk_60in_OF001.fbx
+  artifactKey: Guid(958b0b05753708c4183f06601b2497cd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Office/Models/Desk_60in_OF001.fbx using Guid(958b0b05753708c4183f06601b2497cd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ef6e039b4d5e60ee13f6742aca8ff62b') in 0.291747 seconds 
+  Import took 0.305621 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000625 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Museum/Models/DisplayStand_39in_MM001.fbx
+  artifactKey: Guid(10681b197ebd08f41beb6fea59303d7d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Museum/Models/DisplayStand_39in_MM001.fbx using Guid(10681b197ebd08f41beb6fea59303d7d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6503f50279bf20e6b25e5a72a945bab0') in 0.186146 seconds 
+  Import took 0.200220 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000380 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/LivingRoom/Models/CoffeeTable_48in_LR001.fbx
+  artifactKey: Guid(7bcaccf2c021c03448afcef0522d6026) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/LivingRoom/Models/CoffeeTable_48in_LR001.fbx using Guid(7bcaccf2c021c03448afcef0522d6026) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5482354adc6aa368396b03152793ed93') in 0.225319 seconds 
+  Import took 0.241163 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000479 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/LivingRoom/Models/Clock_24in_LR001.fbx
+  artifactKey: Guid(40f08bac5a9bd934c89a157862de9785) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/LivingRoom/Models/Clock_24in_LR001.fbx using Guid(40f08bac5a9bd934c89a157862de9785) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd54abc1cd45d3bde4f7f2dc820b72a85') in 0.074428 seconds 
+  Import took 0.089513 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000429 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Common/Models/CoatRack_69in_CN001.fbx
+  artifactKey: Guid(a3366df01a75c5e4aa3445f83c05f7f6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Common/Models/CoatRack_69in_CN001.fbx using Guid(a3366df01a75c5e4aa3445f83c05f7f6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '72f8331f7641ad7e3d0f36a053548d08') in 0.111603 seconds 
+  Import took 0.126515 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000411 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/LivingRoom/Models/Couch_88in_LR001.fbx
+  artifactKey: Guid(33a11084ec8fd9148ba828c640265bb8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/LivingRoom/Models/Couch_88in_LR001.fbx using Guid(33a11084ec8fd9148ba828c640265bb8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5f6af8af71f6955e0f7d2715b3488b83') in 0.256517 seconds 
+  Import took 0.271372 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000412 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Office/Models/Desk_52in_OF001.fbx
+  artifactKey: Guid(1d3d7096e5a470f4cbbee08d9661bd58) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Office/Models/Desk_52in_OF001.fbx using Guid(1d3d7096e5a470f4cbbee08d9661bd58) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3f86b75c360042158e35db6e31779197') in 0.240752 seconds 
+  Import took 0.256723 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000392 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Factory/Models/Conveyor_6ft_FY001.fbx
+  artifactKey: Guid(0e05f7465fd2e944582430693279bbf0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Factory/Models/Conveyor_6ft_FY001.fbx using Guid(0e05f7465fd2e944582430693279bbf0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '37e86c676fc1cce8ba760aa556a24132') in 0.168667 seconds 
+  Import took 0.180812 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000397 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/LivingRoom/Models/Console_27.5in_LR001.fbx
+  artifactKey: Guid(e33d897370d393e4ab7c6ce18c5b69ed) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/LivingRoom/Models/Console_27.5in_LR001.fbx using Guid(e33d897370d393e4ab7c6ce18c5b69ed) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1cc2dd10256febd983f3af4ef0fcc646') in 0.143370 seconds 
+  Import took 0.160015 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000397 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/LivingRoom/Models/CoffeeTable_48in_LR002.fbx
+  artifactKey: Guid(db377696b59abc84f8be8dde671f61bd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/LivingRoom/Models/CoffeeTable_48in_LR002.fbx using Guid(db377696b59abc84f8be8dde671f61bd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '737b8fd3eefb7d940737879f1030cbf2') in 0.086874 seconds 
+  Import took 0.101286 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000456 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Office/Models/CoffeeTable_34in_OF001.fbx
+  artifactKey: Guid(78a09f8119469164184dab966d651b02) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Office/Models/CoffeeTable_34in_OF001.fbx using Guid(78a09f8119469164184dab966d651b02) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '160dc7ec4c14c4ca6b851b756d96cc9d') in 0.091155 seconds 
+  Import took 0.106181 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000422 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Bedroom/Models/Environment_20ftx14ft_BR001.fbx
+  artifactKey: Guid(14fa5af7d711d9848aa1ad4bb9db78d0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Bedroom/Models/Environment_20ftx14ft_BR001.fbx using Guid(14fa5af7d711d9848aa1ad4bb9db78d0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd78ddce13ab85bc004ad08be362f7a5d') in 0.345089 seconds 
+  Import took 0.359345 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000390 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/DiningRoom/Models/Chair_32in_DR003.fbx
+  artifactKey: Guid(b06843bbe02f9464a9fb61b94e1a138f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/DiningRoom/Models/Chair_32in_DR003.fbx using Guid(b06843bbe02f9464a9fb61b94e1a138f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'aa2abc21420bf1b7a0332540635c96af') in 0.160219 seconds 
+  Import took 0.174620 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000430 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Backyard/Models/Chair_34in_BY001.fbx
+  artifactKey: Guid(9be7587cbe2d7bf48a8f4baf79ec0d0a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Backyard/Models/Chair_34in_BY001.fbx using Guid(9be7587cbe2d7bf48a8f4baf79ec0d0a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6a93baab4f863b2a8381bab75686b873') in 0.241485 seconds 
+  Import took 0.255645 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000374 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Office/Models/Chair_36in_OF001.fbx
+  artifactKey: Guid(b64b75bc41f41fd4680a504fda2bd668) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Office/Models/Chair_36in_OF001.fbx using Guid(b64b75bc41f41fd4680a504fda2bd668) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f0a9fff658b17674b0a870083f8b3627') in 0.173049 seconds 
+  Import took 0.184904 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000478 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/DiningRoom/Models/Chair_30in_DR001.fbx
+  artifactKey: Guid(8c895b7533a0f9544afa28f57dadd223) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/DiningRoom/Models/Chair_30in_DR001.fbx using Guid(8c895b7533a0f9544afa28f57dadd223) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'becdaa46112354935a970d7b15e7eecf') in 0.117537 seconds 
+  Import took 0.133965 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000430 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Kitchen/Models/Environment_25ftx16ft_KN001.fbx
+  artifactKey: Guid(274183700e5044543a184a6ba15ee153) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Kitchen/Models/Environment_25ftx16ft_KN001.fbx using Guid(274183700e5044543a184a6ba15ee153) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '68107cacb8bd68bf2266b42b0624da00') in 0.417851 seconds 
+  Import took 0.432180 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000451 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Bedroom/Models/CeilingFan_52in_BR001.fbx
+  artifactKey: Guid(dc6a6c08066ebdf4a848547b5d9203dd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Bedroom/Models/CeilingFan_52in_BR001.fbx using Guid(dc6a6c08066ebdf4a848547b5d9203dd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c48e8ae2ba0a3e24fe86e05a2ebd8533') in 0.232668 seconds 
+  Import took 0.247805 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000397 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/LivingRoom/Models/Couch_88in_LR002.fbx
+  artifactKey: Guid(713a6da0be79ff642921c3e5391785e9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/LivingRoom/Models/Couch_88in_LR002.fbx using Guid(713a6da0be79ff642921c3e5391785e9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c1e61fab012202911a369c63aeef4d1f') in 0.244874 seconds 
+  Import took 0.260459 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000417 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Museum/Models/DisplayStand_46in_MM001.fbx
+  artifactKey: Guid(d792015995f0ab5488324bfb21c66821) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Museum/Models/DisplayStand_46in_MM001.fbx using Guid(d792015995f0ab5488324bfb21c66821) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'be68a7c9370d384afe377de8798d880a') in 0.105736 seconds 
+  Import took 0.120182 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000452 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Common/Models/Container_21in_CN001.fbx
+  artifactKey: Guid(6f557811bd88ab141b958becbf869925) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Common/Models/Container_21in_CN001.fbx using Guid(6f557811bd88ab141b958becbf869925) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'cf95ca04a0e88fa17e5ac2e2bf9813e3') in 0.221233 seconds 
+  Import took 0.235152 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000557 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Office/Models/Desk_53in_OF001.fbx
+  artifactKey: Guid(91cb20567967b4e4580269163e40cbaf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Office/Models/Desk_53in_OF001.fbx using Guid(91cb20567967b4e4580269163e40cbaf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8a8235651e682fb8173eb224f87813a5') in 0.144636 seconds 
+  Import took 0.158409 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000433 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Bedroom/Models/Environment_20ftx17ft_BR001.fbx
+  artifactKey: Guid(637df6f0f4d9b7343b7e984649b29faa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Bedroom/Models/Environment_20ftx17ft_BR001.fbx using Guid(637df6f0f4d9b7343b7e984649b29faa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '60ad5ff427cb8e84002e9faddb123f71') in 0.260152 seconds 
+  Import took 0.274986 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000427 seconds.
+  path: Assets/UnityXRContent/Common/ReferenceShapes/Models/Cube.fbx
+  artifactKey: Guid(465e7ddc0e754ad4c8348b3006cb5805) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/Common/ReferenceShapes/Models/Cube.fbx using Guid(465e7ddc0e754ad4c8348b3006cb5805) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4cea34ecc24fd8642a01cf393be69acd') in 0.185853 seconds 
+  Import took 0.202637 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000420 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Kitchen/Models/ShotGlass_KN001.fbx
+  artifactKey: Guid(977c24cc3ba72144287ab7a401399d34) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Kitchen/Models/ShotGlass_KN001.fbx using Guid(977c24cc3ba72144287ab7a401399d34) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'cc14bcb7f7c78e049cd6107d3651844b') in 0.118177 seconds 
+  Import took 0.134686 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000349 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Office/Models/Stool_13.5in_OF001.fbx
+  artifactKey: Guid(511aad22e8e607e44ae8e5edc70e65ca) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Office/Models/Stool_13.5in_OF001.fbx using Guid(511aad22e8e607e44ae8e5edc70e65ca) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'bc0d98850ea5bc86ba769b3210b1d327') in 0.084677 seconds 
+  Import took 0.099059 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000399 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Factory/Models/ShelvingRack_Loaded_FY001.fbx
+  artifactKey: Guid(52de37a3e45cca7429ad850109cffd1a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Factory/Models/ShelvingRack_Loaded_FY001.fbx using Guid(52de37a3e45cca7429ad850109cffd1a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f27e772a4c5930457f4832d3063e034c') in 0.545800 seconds 
+  Import took 0.560058 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000408 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Kitchen/Models/CabinetLower_Backsplash_36Wx24Dx36H_KN001a.fbx
+  artifactKey: Guid(8dce995123e1eec4d81f3e074062d3be) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Kitchen/Models/CabinetLower_Backsplash_36Wx24Dx36H_KN001a.fbx using Guid(8dce995123e1eec4d81f3e074062d3be) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3853f46d999ff03eb3e87ecf445dfe78') in 0.330052 seconds 
+  Import took 0.344682 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000542 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Office/Models/Chair_30in_OF001.fbx
+  artifactKey: Guid(da88ac5b8f72a65458fe7331ff1ef568) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Office/Models/Chair_30in_OF001.fbx using Guid(da88ac5b8f72a65458fe7331ff1ef568) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '30253f24b3a2c04ea15a8115da3997de') in 0.102460 seconds 
+  Import took 0.118735 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000458 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Factory/Models/Tote_5in_FY001.fbx
+  artifactKey: Guid(bc744c6ded3886d4cb45e8426adcb6c4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Factory/Models/Tote_5in_FY001.fbx using Guid(bc744c6ded3886d4cb45e8426adcb6c4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'dca8740dea63369ef25013a8685beaa3') in 0.117656 seconds 
+  Import took 0.143740 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000436 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Museum/Models/SpaceShuttle_MM001.fbx
+  artifactKey: Guid(bac66c3635a53814789f5f1e822b4497) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Museum/Models/SpaceShuttle_MM001.fbx using Guid(bac66c3635a53814789f5f1e822b4497) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ead6ddefd82caf805c641dcd2f7f22d4') in 0.200195 seconds 
+  Import took 0.215132 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000399 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Museum/Models/DisplayBoard_9ft_MM001.fbx
+  artifactKey: Guid(e07f513616be77a438b5d3db922e66f1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Museum/Models/DisplayBoard_9ft_MM001.fbx using Guid(e07f513616be77a438b5d3db922e66f1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '64df0975fe845704f5e6ec6cb98e6d79') in 0.106815 seconds 
+  Import took 0.123145 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000406 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Factory/Models/Environment_180ftx101ft_FY001.fbx
+  artifactKey: Guid(8d0e825dda2f0be4db4c055a7d9a9cfb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Factory/Models/Environment_180ftx101ft_FY001.fbx using Guid(8d0e825dda2f0be4db4c055a7d9a9cfb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e3d15ae900c53c29601ecccd511ed21b') in 0.477809 seconds 
+  Import took 0.494026 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000428 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Factory/Models/ConveyorCorner_6ft_FY001.fbx
+  artifactKey: Guid(d0a7f67e8595f4743abc040eda919966) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Factory/Models/ConveyorCorner_6ft_FY001.fbx using Guid(d0a7f67e8595f4743abc040eda919966) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8378073b9fc94ea0a36314f033dd5d95') in 0.105866 seconds 
+  Import took 0.123239 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000442 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/LivingRoom/Models/CoffeeTable_48in_LR003.fbx
+  artifactKey: Guid(9c47ce68fd78ae8459ab5da12e36d81e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/LivingRoom/Models/CoffeeTable_48in_LR003.fbx using Guid(9c47ce68fd78ae8459ab5da12e36d81e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1e5744269a3d6032dc6ab57245c01bf4') in 0.114458 seconds 
+  Import took 0.135539 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000405 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/LivingRoom/Models/Shelf_48in_LR002.fbx
+  artifactKey: Guid(a2151046f86701f4a9d00ab702cbd5b8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/LivingRoom/Models/Shelf_48in_LR002.fbx using Guid(a2151046f86701f4a9d00ab702cbd5b8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '05a02b621c9280f172b3b3497ad2149f') in 0.132071 seconds 
+  Import took 0.147444 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000376 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Factory/Models/UnityRoboticsRF3_Open_FY001.fbx
+  artifactKey: Guid(4ce0e7ec0105d3a48a00efe91bbf6fc9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Factory/Models/UnityRoboticsRF3_Open_FY001.fbx using Guid(4ce0e7ec0105d3a48a00efe91bbf6fc9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '833bc577be2c3ce41e8c0d61e8a99daa') in 0.299483 seconds 
+  Import took 0.317052 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000624 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/LivingRoom/Models/MediaConsole_86in_LR001.fbx
+  artifactKey: Guid(a66aa248fc9ed4d4eb7fdb6c977a9d7e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/LivingRoom/Models/MediaConsole_86in_LR001.fbx using Guid(a66aa248fc9ed4d4eb7fdb6c977a9d7e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '05dd06f3b41e8d510d7d1c72841d30c5') in 0.233013 seconds 
+  Import took 0.249098 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000380 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Factory/Models/Conveyor_3.5ft_FY001.fbx
+  artifactKey: Guid(e896563895da4cb4ca5e8e0523fc8a27) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Factory/Models/Conveyor_3.5ft_FY001.fbx using Guid(e896563895da4cb4ca5e8e0523fc8a27) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ab1024d1824b1ed92bb7f23534d53a0e') in 0.084150 seconds 
+  Import took 0.099813 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000514 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Kitchen/Models/Utensils_Container_Full_KN001.fbx
+  artifactKey: Guid(2229c6e311f03ef43bc57f44fa0bad65) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Kitchen/Models/Utensils_Container_Full_KN001.fbx using Guid(2229c6e311f03ef43bc57f44fa0bad65) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1acee1d1cecbd5ffcfd97ec2671f02d6') in 0.282037 seconds 
+  Import took 0.301704 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000724 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Museum/Models/Sputnik_MM001.fbx
+  artifactKey: Guid(bc124cf84c7067540847f477933d1fc5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Museum/Models/Sputnik_MM001.fbx using Guid(bc124cf84c7067540847f477933d1fc5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '30467011d19cc3f1d80858aa33f77259') in 0.158863 seconds 
+  Import took 0.172936 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000440 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Museum/Models/DisplayStand_60in_MM001.fbx
+  artifactKey: Guid(1e3a7629d06a51142a67b49578a62228) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Museum/Models/DisplayStand_60in_MM001.fbx using Guid(1e3a7629d06a51142a67b49578a62228) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'eb588aa0196d5d9f54453b00b14828e5') in 0.092821 seconds 
+  Import took 0.108085 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000407 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/LivingRoom/Models/Shelf_32in_LR002.fbx
+  artifactKey: Guid(bbe522e39c951934c91338ae747e7b69) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/LivingRoom/Models/Shelf_32in_LR002.fbx using Guid(bbe522e39c951934c91338ae747e7b69) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ed4cd6b1a440c3eda3877d12c5cbcc8a') in 0.148938 seconds 
+  Import took 0.165394 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000478 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/DiningRoom/Models/Shelf_72in_DR001.fbx
+  artifactKey: Guid(fdee80a7d2dc9f14dbb13733f0ba8e41) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/DiningRoom/Models/Shelf_72in_DR001.fbx using Guid(fdee80a7d2dc9f14dbb13733f0ba8e41) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '914ec3a7e945ac1a07708fed8afccac4') in 0.159722 seconds 
+  Import took 0.174243 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000602 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Common/Models/DeskLamp_13in_CN001.fbx
+  artifactKey: Guid(8059b1b31345c5c4abd07c34de60e35b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Common/Models/DeskLamp_13in_CN001.fbx using Guid(8059b1b31345c5c4abd07c34de60e35b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'dfeb8e46e36690f804ccc3afa94c8b9b') in 0.116299 seconds 
+  Import took 0.133599 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000543 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/LivingRoom/Models/Environment_17.5ftx16.5ft_LR001.fbx
+  artifactKey: Guid(3bb5cf8546442ed47b054127b668978b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/LivingRoom/Models/Environment_17.5ftx16.5ft_LR001.fbx using Guid(3bb5cf8546442ed47b054127b668978b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '872d99f89cf45d78dcb4f40281d8ea3b') in 0.583080 seconds 
+  Import took 0.607323 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000521 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Common/Models/Telephone_CN001.fbx
+  artifactKey: Guid(5fbff82c6570d0b4e831b6a2eac6f99f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Common/Models/Telephone_CN001.fbx using Guid(5fbff82c6570d0b4e831b6a2eac6f99f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'bf22cc4fe64b8dddb668680149e48efe') in 0.343811 seconds 
+  Import took 0.360582 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000386 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Museum/Models/Environment_69ftx48ft_MM001.fbx
+  artifactKey: Guid(c33aade5f6d2dec41afcc9755e4fa24c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Museum/Models/Environment_69ftx48ft_MM001.fbx using Guid(c33aade5f6d2dec41afcc9755e4fa24c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '97af20a4d1b1f5c7c420ec577db27614') in 0.311719 seconds 
+  Import took 0.323089 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000350 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Kitchen/Models/CabinetLower_Backsplash_36Wx24Dx36H_Corner_KN001a.fbx
+  artifactKey: Guid(326c1acc9cb77054ca8e8572e4b43218) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Kitchen/Models/CabinetLower_Backsplash_36Wx24Dx36H_Corner_KN001a.fbx using Guid(326c1acc9cb77054ca8e8572e4b43218) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f172fa16928a701e926cdd2f12669814') in 0.162910 seconds 
+  Import took 0.177087 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000399 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Billboard/Models/Sidewalk_Large_BB002.fbx
+  artifactKey: Guid(64258a6148b7b334a997020f5a6190e9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Billboard/Models/Sidewalk_Large_BB002.fbx using Guid(64258a6148b7b334a997020f5a6190e9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '25ca457798801f0181bb6f7f54bf549b') in 0.798619 seconds 
+  Import took 0.813354 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000382 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/LivingRoom/Models/Shelf_48in_LR001.fbx
+  artifactKey: Guid(a063e5b608470554caf35a8f061220b7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/LivingRoom/Models/Shelf_48in_LR001.fbx using Guid(a063e5b608470554caf35a8f061220b7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c440411d89ddd9edaf547b7104681c2a') in 0.091075 seconds 
+  Import took 0.104624 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000453 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/LivingRoom/Models/Environment_18ftx13ft_LR001.fbx
+  artifactKey: Guid(1175a5fca83b95e48a0aee46f9babd28) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/LivingRoom/Models/Environment_18ftx13ft_LR001.fbx using Guid(1175a5fca83b95e48a0aee46f9babd28) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'fabc886530c65ea42c500d8224bf8e70') in 0.221671 seconds 
+  Import took 0.238262 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000371 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/LivingRoom/Models/Shelf_32in_LR001.fbx
+  artifactKey: Guid(66e2b452eab6ed54c921afc8f91526ec) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/LivingRoom/Models/Shelf_32in_LR001.fbx using Guid(66e2b452eab6ed54c921afc8f91526ec) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9b3a51e2aae36ec42df20cfdd275c561') in 0.128786 seconds 
+  Import took 0.145068 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000468 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/LivingRoom/Models/Couch_88in_LR003.fbx
+  artifactKey: Guid(eee917cb93b4efc4ba0308cc59b31e50) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/LivingRoom/Models/Couch_88in_LR003.fbx using Guid(eee917cb93b4efc4ba0308cc59b31e50) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '229ac777588001f2506f450ed088d1e7') in 0.205835 seconds 
+  Import took 0.227251 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000422 seconds.
+  path: Assets/UnityXRContent/MARS/Templates/Platformer/Models/Crystal.fbx
+  artifactKey: Guid(c771db2c5f7d27349ad0ef02c8d6d1db) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/Templates/Platformer/Models/Crystal.fbx using Guid(c771db2c5f7d27349ad0ef02c8d6d1db) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b0538836de6a0394cb0885434785a0fe') in 0.048265 seconds 
+  Import took 0.071039 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000471 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Office/Models/Storage_27in_OF001.fbx
+  artifactKey: Guid(d1e28b27737b49f43810dd489e9f0183) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Office/Models/Storage_27in_OF001.fbx using Guid(d1e28b27737b49f43810dd489e9f0183) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '44961895e197571ec14c76af44a2cef3') in 0.195600 seconds 
+  Import took 0.211767 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000374 seconds.
+  path: Assets/UnityXRContent/MARS/Templates/Platformer/Models/UnitE.fbx
+  artifactKey: Guid(c694b9df083e45547b2aab2dc5dfe35b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/Templates/Platformer/Models/UnitE.fbx using Guid(c694b9df083e45547b2aab2dc5dfe35b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f3f17d1c2e7d9f4b9c435e646abfcae0') in 0.750633 seconds 
+  Import took 0.766511 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000519 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Backyard/Models/Couch_Patio_67in_BY001.fbx
+  artifactKey: Guid(c35fe1a3241445048bd74afbf91e86c2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Backyard/Models/Couch_Patio_67in_BY001.fbx using Guid(c35fe1a3241445048bd74afbf91e86c2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '045b47f799c4b81c9bb9a5fe25996327') in 0.214466 seconds 
+  Import took 0.230860 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000520 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Backyard/Models/Fence_Wood_SlatsPost_BY002.fbx
+  artifactKey: Guid(35603b459142fed4eaf158a45cc17c0e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Backyard/Models/Fence_Wood_SlatsPost_BY002.fbx using Guid(35603b459142fed4eaf158a45cc17c0e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '84ea7407f39f4d05217381ab97e49cd9') in 0.119480 seconds 
+  Import took 0.135427 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000423 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Bedroom/Models/Environment_12ftx12ft_BR001.fbx
+  artifactKey: Guid(37635c9ad824613488b0fd83783a648d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Bedroom/Models/Environment_12ftx12ft_BR001.fbx using Guid(37635c9ad824613488b0fd83783a648d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'aacceb8f0a9de7fd3eef53fec4acf5c3') in 0.282631 seconds 
+  Import took 0.300797 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000425 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Kitchen/Models/CabinetLower_Backsplash_36Wx24Dx36H_Corner_KN002a.fbx
+  artifactKey: Guid(072ce30d60d30e0439955becb4989171) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Kitchen/Models/CabinetLower_Backsplash_36Wx24Dx36H_Corner_KN002a.fbx using Guid(072ce30d60d30e0439955becb4989171) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f7be461cc36a6f9749556c35720d313e') in 0.175434 seconds 
+  Import took 0.190186 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000431 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/DiningRoom/Models/Chair_32in_DR001.fbx
+  artifactKey: Guid(4bef44a6ccbf31847b9f3e8ceaaff81a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/DiningRoom/Models/Chair_32in_DR001.fbx using Guid(4bef44a6ccbf31847b9f3e8ceaaff81a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b5dea963c2c3b23b897065e0d6c77f41') in 0.151498 seconds 
+  Import took 0.167492 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000406 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Billboard/Models/Sidewalk_Circular_BB001.fbx
+  artifactKey: Guid(f151714698b1dc349a079c6873f27f31) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Billboard/Models/Sidewalk_Circular_BB001.fbx using Guid(f151714698b1dc349a079c6873f27f31) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f94dcc292fb837e9a76682a14c9f27cd') in 0.112351 seconds 
+  Import took 0.125660 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000394 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Billboard/Models/Sidewalk_Large_Corner_BB001.fbx
+  artifactKey: Guid(2f3e9994457bf2c4abf4d91ab7a07f59) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Billboard/Models/Sidewalk_Large_Corner_BB001.fbx using Guid(2f3e9994457bf2c4abf4d91ab7a07f59) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '561c80b36ad2a38b01b04505ebb669d9') in 0.085664 seconds 
+  Import took 0.103216 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000447 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Common/Models/Container_12in_CN002.fbx
+  artifactKey: Guid(7a9282c11369bb547be7b880f4cbff1b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Common/Models/Container_12in_CN002.fbx using Guid(7a9282c11369bb547be7b880f4cbff1b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e4145762faad12d9ab6a7f7b1e670910') in 0.103601 seconds 
+  Import took 0.121424 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000581 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/LivingRoom/Models/CoffeeTable_50in_LR001.fbx
+  artifactKey: Guid(d1cc49c4ad7a83148a74d6104f2ecc72) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/LivingRoom/Models/CoffeeTable_50in_LR001.fbx using Guid(d1cc49c4ad7a83148a74d6104f2ecc72) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e696d4e435da3ef58214bc58d21ce043') in 0.132898 seconds 
+  Import took 0.150779 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000442 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Bedroom/Models/Dresser_55in_BR001.fbx
+  artifactKey: Guid(0414e3ad508c1a749a2de33c42fc949e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Bedroom/Models/Dresser_55in_BR001.fbx using Guid(0414e3ad508c1a749a2de33c42fc949e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '467c49162acaeef1e10c7b75a3c2a50c') in 0.258905 seconds 
+  Import took 0.276492 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000447 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/LivingRoom/Models/Shelf_18in_LR001.fbx
+  artifactKey: Guid(ddbfe32ecfb03c248ab397e468b30b7b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/LivingRoom/Models/Shelf_18in_LR001.fbx using Guid(ddbfe32ecfb03c248ab397e468b30b7b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ac30ed82298ae3101ac7018bc766c87b') in 0.086055 seconds 
+  Import took 0.100818 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000408 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Kitchen/Models/Environment_17ftx16ft_KN001.fbx
+  artifactKey: Guid(8f31349f37701924e8ce7c017737bff5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Kitchen/Models/Environment_17ftx16ft_KN001.fbx using Guid(8f31349f37701924e8ce7c017737bff5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '19a3b0a8cc2f104243b17d298022b396') in 0.292849 seconds 
+  Import took 0.308987 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000449 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Kitchen/Models/CabinetLower_Backsplash_30Wx24Dx36H_Sink_KN002a.fbx
+  artifactKey: Guid(808c570684602574e8b98fbb9717fff3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Kitchen/Models/CabinetLower_Backsplash_30Wx24Dx36H_Sink_KN002a.fbx using Guid(808c570684602574e8b98fbb9717fff3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9ed08ebe6896d7f4a337fc82f93ca5e6') in 0.235878 seconds 
+  Import took 0.250832 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000450 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Office/Models/PC_OF001.fbx
+  artifactKey: Guid(0d530663b1fec044788e7c4a7b456d4b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Office/Models/PC_OF001.fbx using Guid(0d530663b1fec044788e7c4a7b456d4b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '02c9d9d951580db3e2ccce085e7ba8c9') in 0.291537 seconds 
+  Import took 0.306513 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000446 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Bedroom/Models/Chest_42in_BR001.fbx
+  artifactKey: Guid(0217f4f1af1f1dc4bbaecdc92d563215) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Bedroom/Models/Chest_42in_BR001.fbx using Guid(0217f4f1af1f1dc4bbaecdc92d563215) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e473847eeaedf9dcbc78df247e406bcb') in 0.106389 seconds 
+  Import took 0.121917 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000383 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Factory/Models/ConveyorTable_6ft_FY001.fbx
+  artifactKey: Guid(d6e38c158a0563c4e8842dd7d44947b7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Factory/Models/ConveyorTable_6ft_FY001.fbx using Guid(d6e38c158a0563c4e8842dd7d44947b7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '426a6c25036adf5449bb5913edec9e97') in 0.138500 seconds 
+  Import took 0.153811 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000387 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Billboard/Models/Sidewalk_Large_BB001.fbx
+  artifactKey: Guid(adc7d1850ec5bbe4bbea5ff05c244161) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Billboard/Models/Sidewalk_Large_BB001.fbx using Guid(adc7d1850ec5bbe4bbea5ff05c244161) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '43443e9247441c2f712b458aa6ea0fb0') in 0.086896 seconds 
+  Import took 0.103973 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000485 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Backyard/Models/Chair_Patio_34in_BY002.fbx
+  artifactKey: Guid(222330ee07ea132438f59d540d06482e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Backyard/Models/Chair_Patio_34in_BY002.fbx using Guid(222330ee07ea132438f59d540d06482e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '455498811471b3cb9f0025fff87a3bb2') in 0.145130 seconds 
+  Import took 0.158803 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000472 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Kitchen/Models/CabinetLower_Backsplash_45Wx24Dx36H_CornerSink_KN001a.fbx
+  artifactKey: Guid(b7efba04346da7944b4f103882e005b1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Kitchen/Models/CabinetLower_Backsplash_45Wx24Dx36H_CornerSink_KN001a.fbx using Guid(b7efba04346da7944b4f103882e005b1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '20398ec42ae479a5c590ae56b75bf8e5') in 0.248352 seconds 
+  Import took 0.267131 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000418 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/LivingRoom/Models/CoffeeTable_43in_LR001.fbx
+  artifactKey: Guid(79f61600bea9ff84ba4eaf2690addef1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/LivingRoom/Models/CoffeeTable_43in_LR001.fbx using Guid(79f61600bea9ff84ba4eaf2690addef1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'cfcf50715eb656feb889307281765d6f') in 0.114863 seconds 
+  Import took 0.131645 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000468 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Museum/Models/DisplayStand_36in_MM001.fbx
+  artifactKey: Guid(d4761a6a14826f24cbecad2329af7bfb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Museum/Models/DisplayStand_36in_MM001.fbx using Guid(d4761a6a14826f24cbecad2329af7bfb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f3ba8fa90c932591e2c72b8d136018b8') in 0.104900 seconds 
+  Import took 0.122404 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000352 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/LivingRoom/Models/Chair_32in_LR002.fbx
+  artifactKey: Guid(6ce0bea40d73d0740937e1171894b926) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/LivingRoom/Models/Chair_32in_LR002.fbx using Guid(6ce0bea40d73d0740937e1171894b926) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8408cc044bc1b60e333721c4ab30458b') in 0.150968 seconds 
+  Import took 0.165308 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000411 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/LivingRoom/Models/Environment_20ftx18.5ft_LR001.fbx
+  artifactKey: Guid(db33cbf279fd7d440a4dbb4325d92836) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/LivingRoom/Models/Environment_20ftx18.5ft_LR001.fbx using Guid(db33cbf279fd7d440a4dbb4325d92836) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '196bb83be220bda2c058aa22da24530a') in 0.223539 seconds 
+  Import took 0.238653 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000453 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Office/Models/Chair_38in_OF001.fbx
+  artifactKey: Guid(fb112a7c17261df45ba8b865a93ec54e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Office/Models/Chair_38in_OF001.fbx using Guid(fb112a7c17261df45ba8b865a93ec54e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '079b097eb0c64b43a34f3d00344884c3') in 0.181953 seconds 
+  Import took 0.201126 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000391 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Kitchen/Models/CabinetLower_Backsplash_54Wx24Dx36H_Corner_KN001a.fbx
+  artifactKey: Guid(f7288ba042c6455478b2e5ebc637adb9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Kitchen/Models/CabinetLower_Backsplash_54Wx24Dx36H_Corner_KN001a.fbx using Guid(f7288ba042c6455478b2e5ebc637adb9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4469844be263ee5aed9c5b8b7457ccd2') in 0.493380 seconds 
+  Import took 0.514389 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000613 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Kitchen/Models/Cooktop_30in_Electric_KN001.fbx
+  artifactKey: Guid(84979f0cf1ea3db4aa31f0aaa805c4f9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Kitchen/Models/Cooktop_30in_Electric_KN001.fbx using Guid(84979f0cf1ea3db4aa31f0aaa805c4f9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '70cbc8d1cb5e3b1ba4f314280824f862') in 0.136902 seconds 
+  Import took 0.155107 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000440 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Kitchen/Models/CabinetLower_Backsplash_30Wx24Dx36H_Sink_KN001a.fbx
+  artifactKey: Guid(0e0887c6cc8422845ab8846edecc8012) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Kitchen/Models/CabinetLower_Backsplash_30Wx24Dx36H_Sink_KN001a.fbx using Guid(0e0887c6cc8422845ab8846edecc8012) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c6ef1965d4b0d843ddb0c23939396754') in 0.209545 seconds 
+  Import took 0.226884 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000443 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Park/Models/Terrain_322ftx300ft_PK001.fbx
+  artifactKey: Guid(beba0a1c299e4944f8216f547d962d66) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Park/Models/Terrain_322ftx300ft_PK001.fbx using Guid(beba0a1c299e4944f8216f547d962d66) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2c68ec148618837994d0a3385753bd88') in 0.224849 seconds 
+  Import took 0.241476 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000430 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Backyard/Models/Terrain_55ftx40ft_BY001.fbx
+  artifactKey: Guid(750287bf2e8c101479cbde7f03dc0779) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Backyard/Models/Terrain_55ftx40ft_BY001.fbx using Guid(750287bf2e8c101479cbde7f03dc0779) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '99d6f02bbb8c81d66ff6b0bf21bd5334') in 0.398076 seconds 
+  Import took 0.413950 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000399 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Kitchen/Models/Cooktop_30in_Gas_KN001.fbx
+  artifactKey: Guid(2f5a69a445afdda449b9a0bddbbf3946) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Kitchen/Models/Cooktop_30in_Gas_KN001.fbx using Guid(2f5a69a445afdda449b9a0bddbbf3946) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '33e2497267de141f96213fd22d9b96c6') in 0.209637 seconds 
+  Import took 0.225720 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000428 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/LivingRoom/Models/Couch_106in_LR001.fbx
+  artifactKey: Guid(65e4b9ed4b05b3945ae904252a9558e0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/LivingRoom/Models/Couch_106in_LR001.fbx using Guid(65e4b9ed4b05b3945ae904252a9558e0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'df583d997605f3b2474fc4ef9ab2f668') in 0.096070 seconds 
+  Import took 0.110771 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000447 seconds.
+  path: Assets/UnityXRContent/Common/ReferenceShapes/Models/Cylinder.fbx
+  artifactKey: Guid(debd3805a0d750f4c82f6b20dbc78569) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/Common/ReferenceShapes/Models/Cylinder.fbx using Guid(debd3805a0d750f4c82f6b20dbc78569) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9fa92d6451cb4fc3c5f11b324f25de5b') in 0.111855 seconds 
+  Import took 0.129717 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000371 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Museum/Models/DisplayStand_35in_MM001.fbx
+  artifactKey: Guid(f01f95ff1a2b58241913d00b1d4dc25f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Museum/Models/DisplayStand_35in_MM001.fbx using Guid(f01f95ff1a2b58241913d00b1d4dc25f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3064ed9c74e8913cee95e160a27f249e') in 0.072290 seconds 
+  Import took 0.090244 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000425 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/LivingRoom/Models/TV_65in_LR001.fbx
+  artifactKey: Guid(44b9da52c02ba75488b83db40b2b4d1b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/LivingRoom/Models/TV_65in_LR001.fbx using Guid(44b9da52c02ba75488b83db40b2b4d1b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f26cb6cbec465c05f257c4f133b5768c') in 0.095545 seconds 
+  Import took 0.108639 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000384 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Museum/Models/CubeSat_MM001.fbx
+  artifactKey: Guid(69428ccc4cc675a40b633bb198680bd4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Museum/Models/CubeSat_MM001.fbx using Guid(69428ccc4cc675a40b633bb198680bd4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6be5ad90d4a4280492502ff3ab0c79dc') in 0.128915 seconds 
+  Import took 0.142189 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000486 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/DiningRoom/Models/Chair_32in_DR004.fbx
+  artifactKey: Guid(e6c8b4e65f969a6489ca7070f15ac291) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/DiningRoom/Models/Chair_32in_DR004.fbx using Guid(e6c8b4e65f969a6489ca7070f15ac291) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'db57f8de1365ef0a8361cbf6b0f256f5') in 0.225383 seconds 
+  Import took 0.242690 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000567 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Kitchen/Models/PaperTowel_Dispenser_14in_KN001.fbx
+  artifactKey: Guid(d288ddd8450603e4e86c92721048e29b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Kitchen/Models/PaperTowel_Dispenser_14in_KN001.fbx using Guid(d288ddd8450603e4e86c92721048e29b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '254967243f7cd2b43c2ca2ee2090c1f1') in 0.360063 seconds 
+  Import took 0.374632 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000371 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Office/Models/Chair_31.5in_OF001.fbx
+  artifactKey: Guid(d484de6d4d50c884f9c96d14b33e791e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Office/Models/Chair_31.5in_OF001.fbx using Guid(d484de6d4d50c884f9c96d14b33e791e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7f144c236c2956eddfd6f27b01bad4cb') in 0.163862 seconds 
+  Import took 0.182329 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000683 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Kitchen/Models/CabinetLower_Backsplash_30Wx24Dx36H_KN002a.fbx
+  artifactKey: Guid(2012b71c22f1262429a544038f981eb2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Kitchen/Models/CabinetLower_Backsplash_30Wx24Dx36H_KN002a.fbx using Guid(2012b71c22f1262429a544038f981eb2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '541d4d0daf65f188ed834c9a0843d9c9') in 0.606965 seconds 
+  Import took 0.623170 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000406 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Backyard/Models/Chair_Adirondack_36in_BY001.fbx
+  artifactKey: Guid(84567d479d2043646a30fe47b1bfb794) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Backyard/Models/Chair_Adirondack_36in_BY001.fbx using Guid(84567d479d2043646a30fe47b1bfb794) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '990c65faf6bc41afe40118e22b571a3d') in 0.098104 seconds 
+  Import took 0.112902 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000411 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/LivingRoom/Models/Chair_43in_LR001.fbx
+  artifactKey: Guid(09e38b27095eb364c9d0259234ce6610) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/LivingRoom/Models/Chair_43in_LR001.fbx using Guid(09e38b27095eb364c9d0259234ce6610) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd394c2425a1fca3c4e7bf8c5f0caa249') in 0.100760 seconds 
+  Import took 0.117444 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000520 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Kitchen/Models/Dishwasher_30in_KN001.fbx
+  artifactKey: Guid(62dd8f33cbf152346ab87c794780767f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Kitchen/Models/Dishwasher_30in_KN001.fbx using Guid(62dd8f33cbf152346ab87c794780767f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '77bb7067f2d25e58f32f0e1e83367ea7') in 0.085901 seconds 
+  Import took 0.102471 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000457 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Backyard/Models/Terrain_45ftx40ft_BY001.fbx
+  artifactKey: Guid(9806964c0476e9a468f175cd8a5a2f89) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Backyard/Models/Terrain_45ftx40ft_BY001.fbx using Guid(9806964c0476e9a468f175cd8a5a2f89) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3e86daf06301f6547114d08ea66c8286') in 0.161975 seconds 
+  Import took 0.179499 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000459 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Common/Models/Coaster_4in_CN001.fbx
+  artifactKey: Guid(80f004e26099d1e44baef5569fca6cea) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Common/Models/Coaster_4in_CN001.fbx using Guid(80f004e26099d1e44baef5569fca6cea) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4153ad04e45f4091004d8f81116f90e5') in 0.100531 seconds 
+  Import took 0.118035 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000476 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Bedroom/Models/Dresser_36in_BR001.fbx
+  artifactKey: Guid(474e7ce3d03299e41853dd93ef889d5d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Bedroom/Models/Dresser_36in_BR001.fbx using Guid(474e7ce3d03299e41853dd93ef889d5d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c5696489e3cfbcef1e563cf13b0e8350') in 0.149849 seconds 
+  Import took 0.165687 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000407 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Backyard/Models/Fence_Wood_SlatsPost_BY001.fbx
+  artifactKey: Guid(36da5c14c56a87246bc518d4ad654f2c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Backyard/Models/Fence_Wood_SlatsPost_BY001.fbx using Guid(36da5c14c56a87246bc518d4ad654f2c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2bb3b7723ebe7e5195f90f6cb1d3de84') in 0.195353 seconds 
+  Import took 0.211776 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000341 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Backyard/Models/Chair_Patio_34in_BY001.fbx
+  artifactKey: Guid(ab61084aca18ff942a67494ccb321b30) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Backyard/Models/Chair_Patio_34in_BY001.fbx using Guid(ab61084aca18ff942a67494ccb321b30) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1e4da16420511da7969c2ce61e065cb7') in 0.234160 seconds 
+  Import took 0.251564 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000491 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Kitchen/Models/CabinetLower_Backsplash_36Wx24Dx36H_KN002a.fbx
+  artifactKey: Guid(5028e424da31ff5488a724933701255b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Kitchen/Models/CabinetLower_Backsplash_36Wx24Dx36H_KN002a.fbx using Guid(5028e424da31ff5488a724933701255b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b6dd1437dfd577ce82cc3b48001c5784') in 0.283365 seconds 
+  Import took 0.299455 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000393 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/LivingRoom/Models/CoffeeTable_60in_LR001.fbx
+  artifactKey: Guid(6ec33f563df33a84287da0fb5bf1e720) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/LivingRoom/Models/CoffeeTable_60in_LR001.fbx using Guid(6ec33f563df33a84287da0fb5bf1e720) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '80fff914ab38d375e3a51c0d57ed19b6') in 0.092162 seconds 
+  Import took 0.108648 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000444 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/LivingRoom/Models/Chair_32in_LR001.fbx
+  artifactKey: Guid(b5d37d5332b1b504db1f8ce0e1d01d0b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/LivingRoom/Models/Chair_32in_LR001.fbx using Guid(b5d37d5332b1b504db1f8ce0e1d01d0b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '95c8d835ead4ee6751e3b376e9deec38') in 0.085721 seconds 
+  Import took 0.102440 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000435 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Office/Models/Storage_27in_OF002.fbx
+  artifactKey: Guid(4f712cfdfbf715e4fbd42bc064858ffe) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Office/Models/Storage_27in_OF002.fbx using Guid(4f712cfdfbf715e4fbd42bc064858ffe) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '86c458e3fdf814bfeb671e84ab564da4') in 0.066428 seconds 
+  Import took 0.083730 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000410 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Office/Models/TissueBox_6in_OF001.fbx
+  artifactKey: Guid(e01150ab321227c4db74be3c9dc69c48) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Office/Models/TissueBox_6in_OF001.fbx using Guid(e01150ab321227c4db74be3c9dc69c48) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '39eedf488b5a7120d44b36120014a325') in 0.091681 seconds 
+  Import took 0.106556 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000409 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/DiningRoom/Models/Chair_32in_DR002.fbx
+  artifactKey: Guid(861e0f5502ee9b142829282c0bdbc5e1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/DiningRoom/Models/Chair_32in_DR002.fbx using Guid(861e0f5502ee9b142829282c0bdbc5e1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b3a9bcea8ab29d2be49d2332b735f9e3') in 0.120118 seconds 
+  Import took 0.137367 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000416 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/LivingRoom/Models/Chair_29in_LR001.fbx
+  artifactKey: Guid(0ac53f58cace55f4a886e75624380804) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/LivingRoom/Models/Chair_29in_LR001.fbx using Guid(0ac53f58cace55f4a886e75624380804) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'aaff41338ab5b38a08d864982c55d957') in 0.162106 seconds 
+  Import took 0.178615 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000419 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Office/Models/Chair_39in_OF001.fbx
+  artifactKey: Guid(7cb75009a8ae6ae43a141d3f065f8534) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Office/Models/Chair_39in_OF001.fbx using Guid(7cb75009a8ae6ae43a141d3f065f8534) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e66d6d3d6302935a1129309b654474c4') in 0.185273 seconds 
+  Import took 0.200877 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000523 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Kitchen/Models/Toaster_11in_KN001.fbx
+  artifactKey: Guid(bfd19cb4fa0a62445bdd5ea17f1af4a6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Kitchen/Models/Toaster_11in_KN001.fbx using Guid(bfd19cb4fa0a62445bdd5ea17f1af4a6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd4af2a5fc58ec671a007e6f3fdf2d83f') in 0.101014 seconds 
+  Import took 0.117156 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000370 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Factory/Models/BugSprayCan_FY001.fbx
+  artifactKey: Guid(198cd484665419248a8eeede4e273c1f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Factory/Models/BugSprayCan_FY001.fbx using Guid(198cd484665419248a8eeede4e273c1f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'dd898b81cb4bbd2c98b5c00049eceac6') in 0.110134 seconds 
+  Import took 0.126141 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000451 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Factory/Models/ShelvingRack_FY001.fbx
+  artifactKey: Guid(dac3015d25c5ddb4291bdc9194d22098) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Factory/Models/ShelvingRack_FY001.fbx using Guid(dac3015d25c5ddb4291bdc9194d22098) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b66f493df59f717df68a191765db78fd') in 0.092648 seconds 
+  Import took 0.108778 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000381 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Kitchen/Models/CabinetLower_Backsplash_39Wx24Dx36H_BlindCorner_KN001a.fbx
+  artifactKey: Guid(b0f0f0a24ea18b0429e78cb954fb0447) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Kitchen/Models/CabinetLower_Backsplash_39Wx24Dx36H_BlindCorner_KN001a.fbx using Guid(b0f0f0a24ea18b0429e78cb954fb0447) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4fc506911d90f2256bebe4ee09407fcd') in 0.259299 seconds 
+  Import took 0.274948 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000378 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Billboard/Models/Sidewalk_Small_BB001.fbx
+  artifactKey: Guid(d6c774fa1abb65340ac6e3204716d095) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Billboard/Models/Sidewalk_Small_BB001.fbx using Guid(d6c774fa1abb65340ac6e3204716d095) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6c8c11d38aae13792e9225f1eeb1fc36') in 0.175240 seconds 
+  Import took 0.190647 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000407 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/DiningRoom/Models/Silverware_Set_DR001.fbx
+  artifactKey: Guid(c921e05d3418fa743a304fc54b7b155f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/DiningRoom/Models/Silverware_Set_DR001.fbx using Guid(c921e05d3418fa743a304fc54b7b155f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '786aa8b6f1f62b08dc6d73e34311b574') in 0.234557 seconds 
+  Import took 0.250306 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000396 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/LivingRoom/Models/Console_27.5in_LR002.fbx
+  artifactKey: Guid(7666d3113abf71b4fb5e67587a5bcb11) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/LivingRoom/Models/Console_27.5in_LR002.fbx using Guid(7666d3113abf71b4fb5e67587a5bcb11) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c547d679d0df21bdca61134137bfe5c0') in 0.121730 seconds 
+  Import took 0.139547 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.001249 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Kitchen/Models/StockPot_9.5in_KN001.fbx
+  artifactKey: Guid(5942d15c10898574494466329b8eff0f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Kitchen/Models/StockPot_9.5in_KN001.fbx using Guid(5942d15c10898574494466329b8eff0f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '84a6aef2c211ad224604d01aa00f780e') in 0.121545 seconds 
+  Import took 0.140139 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000472 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/LivingRoom/Models/Console_31in_LR001.fbx
+  artifactKey: Guid(859dbe9060050424d86852d08d5f8738) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/LivingRoom/Models/Console_31in_LR001.fbx using Guid(859dbe9060050424d86852d08d5f8738) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8d64a8866e7f5738e6745041679f11a9') in 0.139133 seconds 
+  Import took 0.155046 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000426 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Office/Models/Desk_71in_OF001.fbx
+  artifactKey: Guid(7d56cc41b90af4142a7db63766886755) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Office/Models/Desk_71in_OF001.fbx using Guid(7d56cc41b90af4142a7db63766886755) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a5aea0421576a09b5288309d30306d4c') in 0.124995 seconds 
+  Import took 0.138880 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 6113.755304 seconds.
+  path: Assets/UnityXRContent/MARS/Templates/Platformer/Textures/Crystal_N.png
+  artifactKey: Guid(2ec241b65bcf66f4a92e5884a33e0322) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/Templates/Platformer/Textures/Crystal_N.png using Guid(2ec241b65bcf66f4a92e5884a33e0322) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f4949ccb67c53939125017a921acbf10') in 0.210234 seconds 
+  Import took 0.302896 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 45.832904 seconds.
+  path: Assets/UnityXRContent/MARS/Templates/Platformer/Materials/Green Crystal.mat
+  artifactKey: Guid(9c50a1f82285dce4aa0c91c0f38d876a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/Templates/Platformer/Materials/Green Crystal.mat using Guid(9c50a1f82285dce4aa0c91c0f38d876a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '83fa20c112670e8193661275b30043bf') in 0.099166 seconds 
+  Import took 0.116767 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000426 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Billboard/ImageMarkers/Synthetic Image Marker (1)Material.mat
+  artifactKey: Guid(3431251bbc5fad04c8a33ae549afaf09) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Billboard/ImageMarkers/Synthetic Image Marker (1)Material.mat using Guid(3431251bbc5fad04c8a33ae549afaf09) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e534b4cebb95d93e55379fff488b3ec2') in 0.797693 seconds 
+  Import took 0.816366 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000465 seconds.
+  path: Assets/UnityXRContent/MARS/Templates/Platformer/Materials/ParticleCollect_Embers.mat
+  artifactKey: Guid(776677ab3818fb249adaca05f4e04545) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/Templates/Platformer/Materials/ParticleCollect_Embers.mat using Guid(776677ab3818fb249adaca05f4e04545) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0d0724c042dd6cab2c63f7c656e20f1f') in 0.477760 seconds 
+  Import took 0.495527 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000384 seconds.
+  path: Assets/UnityXRContent/MARS/Templates/Platformer/Materials/UnitE.mat
+  artifactKey: Guid(ff8332163f21e1a4aa443b22ff4f59ec) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/Templates/Platformer/Materials/UnitE.mat using Guid(ff8332163f21e1a4aa443b22ff4f59ec) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '974eb9b99c5d26647ae88b491252117a') in 0.046767 seconds 
+  Import took 0.061823 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000365 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Common/Materials/SimEnvironment_Carpet.mat
+  artifactKey: Guid(a45da6a786bfbc4478dbf43496f1c8b6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Common/Materials/SimEnvironment_Carpet.mat using Guid(a45da6a786bfbc4478dbf43496f1c8b6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '74142c38411d16783ac0ddaa4dbd9394') in 1.037125 seconds 
+  Import took 1.056079 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000497 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Museum/ImageMarkers/Synthetic Image Marker (5)Material.mat
+  artifactKey: Guid(b231485e894c09b488ad406894ec0fd6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Museum/ImageMarkers/Synthetic Image Marker (5)Material.mat using Guid(b231485e894c09b488ad406894ec0fd6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '745c2e407fc7bd81bafba4121844a1c5') in 0.065737 seconds 
+  Import took 0.085483 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000367 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Museum/ImageMarkers/Synthetic Image Marker (1)Material.mat
+  artifactKey: Guid(4e7cca680bf103049b1aa3db7cc58866) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Museum/ImageMarkers/Synthetic Image Marker (1)Material.mat using Guid(4e7cca680bf103049b1aa3db7cc58866) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '462d50eaec3eb04d63150b7a5fecd5fc') in 0.073780 seconds 
+  Import took 0.088593 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000459 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Museum/ImageMarkers/Synthetic Image Marker (6)Material.mat
+  artifactKey: Guid(a86b4de78091810419756cac0738dd10) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Museum/ImageMarkers/Synthetic Image Marker (6)Material.mat using Guid(a86b4de78091810419756cac0738dd10) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4abf132f60bb7a3b1cacf2fb3bd791ac') in 0.047127 seconds 
+  Import took 0.064886 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000389 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Common/Materials/SimEnvironment_Object_Evaluate.mat
+  artifactKey: Guid(21edcecad90cc88459870b52f03fdba8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Common/Materials/SimEnvironment_Object_Evaluate.mat using Guid(21edcecad90cc88459870b52f03fdba8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '509451b939c6b984f6572c0319b7f3ef') in 0.379791 seconds 
+  Import took 0.394372 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000378 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Common/Materials/SimEnvironment_Object_Force_XRay.mat
+  artifactKey: Guid(9748036049715804ca52a9be8797692d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Common/Materials/SimEnvironment_Object_Force_XRay.mat using Guid(9748036049715804ca52a9be8797692d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c26377057dd2d50e147d94558ccf3a65') in 0.057968 seconds 
+  Import took 0.073704 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000365 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Common/Materials/SimEnvironment_Floor.mat
+  artifactKey: Guid(78bbd21dc1daae54699fcc35057905b8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Common/Materials/SimEnvironment_Floor.mat using Guid(78bbd21dc1daae54699fcc35057905b8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'fc3851361f785e0ab96cb54912612fd6') in 0.051470 seconds 
+  Import took 0.067002 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000397 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Backyard/Models/Sandbox_8ftx8ft_BY001.fbx
+  artifactKey: Guid(5785c92c71301a847ae9380ac467b096) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Backyard/Models/Sandbox_8ftx8ft_BY001.fbx using Guid(5785c92c71301a847ae9380ac467b096) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0853cf522dcdada92d14d7c7ab0eecd5') in 0.162220 seconds 
+  Import took 0.176651 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000549 seconds.
+  path: Assets/UnityXRContent/MARS/ReferenceObjects/Materials/Shared_Object.mat
+  artifactKey: Guid(dc693f52aa5134c419f304b564c303f4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/ReferenceObjects/Materials/Shared_Object.mat using Guid(dc693f52aa5134c419f304b564c303f4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'fc02b24778c9225713a2143257f73fde') in 0.077419 seconds 
+  Import took 0.092132 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000389 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Museum/ImageMarkers/Synthetic Image Marker (2)Material.mat
+  artifactKey: Guid(0c11d015368803d47ba8f87234206a7b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Museum/ImageMarkers/Synthetic Image Marker (2)Material.mat using Guid(0c11d015368803d47ba8f87234206a7b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7890206eca91aaf024019c3f278041c1') in 0.048321 seconds 
+  Import took 0.067157 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000706 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Common/Materials/SimEnvironment_Rug.mat
+  artifactKey: Guid(dd3004f8ef8cddc4bb500ded4b8cb97c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Common/Materials/SimEnvironment_Rug.mat using Guid(dd3004f8ef8cddc4bb500ded4b8cb97c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5650eb88066833d6bb616fda2f66b874') in 0.051461 seconds 
+  Import took 0.073544 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000450 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Common/Materials/SimEnvironment_Object.mat
+  artifactKey: Guid(afb9013263732024fb75caaa0e4a1e38) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Common/Materials/SimEnvironment_Object.mat using Guid(afb9013263732024fb75caaa0e4a1e38) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'faa41468c68c7416e1a1ecae3d42c06d') in 0.044531 seconds 
+  Import took 0.059657 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000439 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Billboard/ImageMarkers/Synthetic Image Marker (2)Material.mat
+  artifactKey: Guid(0f914adf0f3f4aa44ba3adcdb62cb274) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Billboard/ImageMarkers/Synthetic Image Marker (2)Material.mat using Guid(0f914adf0f3f4aa44ba3adcdb62cb274) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'df2af1e9707d364b6650d68c419fd98b') in 0.048491 seconds 
+  Import took 0.065704 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000579 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Billboard/ImageMarkers/Synthetic Image Marker (4)Material.mat
+  artifactKey: Guid(b964b3361d436bc48af1441b2b36ce21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Billboard/ImageMarkers/Synthetic Image Marker (4)Material.mat using Guid(b964b3361d436bc48af1441b2b36ce21) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0e18f2d49b84ecd38259e90b7c93e1e2') in 0.045735 seconds 
+  Import took 0.063527 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000477 seconds.
+  path: Assets/UnityXRContent/MARS/Templates/Platformer/Materials/ParticleCollect_Shockwave.mat
+  artifactKey: Guid(65586f2fde3974c4e9469dfe6cf89338) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/Templates/Platformer/Materials/ParticleCollect_Shockwave.mat using Guid(65586f2fde3974c4e9469dfe6cf89338) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0f07df8f0dafba33c2f972ca49ad5d0b') in 0.186207 seconds 
+  Import took 0.201052 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000408 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Billboard/ImageMarkers/Synthetic Image Marker (5)Material.mat
+  artifactKey: Guid(8fa6a42fb25af094aa84eac9cffc3d57) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Billboard/ImageMarkers/Synthetic Image Marker (5)Material.mat using Guid(8fa6a42fb25af094aa84eac9cffc3d57) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '86271c5effe37e3f1cd2c009e86237e2') in 0.040864 seconds 
+  Import took 0.058125 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000375 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Billboard/ImageMarkers/Synthetic Image Marker (3)Material.mat
+  artifactKey: Guid(f8706ef1cbfd66b4cbc8ab52ec5920d8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Billboard/ImageMarkers/Synthetic Image Marker (3)Material.mat using Guid(f8706ef1cbfd66b4cbc8ab52ec5920d8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2ffe29526fd3d6ab1621764f288c6ce6') in 0.046918 seconds 
+  Import took 0.063516 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000376 seconds.
+  path: Assets/UnityXRContent/MARS/Templates/Platformer/Materials/ParticleCollect_Lightning.mat
+  artifactKey: Guid(0b1b6a2d22d96564f9037ae143ea84cf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/Templates/Platformer/Materials/ParticleCollect_Lightning.mat using Guid(0b1b6a2d22d96564f9037ae143ea84cf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5d23108867b289beca1b363ebffa297d') in 0.175683 seconds 
+  Import took 0.192892 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000432 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Museum/ImageMarkers/Synthetic Image Marker (4)Material.mat
+  artifactKey: Guid(66c898ef692d21e4ab353bf5d9749c99) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Museum/ImageMarkers/Synthetic Image Marker (4)Material.mat using Guid(66c898ef692d21e4ab353bf5d9749c99) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2b64a9448a19ff26f8ed4e5c6be42404') in 0.040573 seconds 
+  Import took 0.054723 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000404 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Common/Materials/SimEnvironment_Ceiling.mat
+  artifactKey: Guid(53ffede1aeb568b4182962ff26e3eab1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Common/Materials/SimEnvironment_Ceiling.mat using Guid(53ffede1aeb568b4182962ff26e3eab1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a5469da6d25f696b2640924c01ae53d2') in 0.048776 seconds 
+  Import took 0.063400 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000379 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Common/Materials/SimEnvironment_Glass.mat
+  artifactKey: Guid(4ee915083e8daf746939f79bf2c8391e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Common/Materials/SimEnvironment_Glass.mat using Guid(4ee915083e8daf746939f79bf2c8391e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a8e1f39962161349c1d3404e06b62fda') in 0.050182 seconds 
+  Import took 0.064555 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000373 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Common/Materials/SimEnvironment_Object_Accent.mat
+  artifactKey: Guid(bf722566181aa954399752bb58be7df3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Common/Materials/SimEnvironment_Object_Accent.mat using Guid(bf722566181aa954399752bb58be7df3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3a270f35286e294c7e301e3ab3bec521') in 0.060140 seconds 
+  Import took 0.075083 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000441 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Museum/ImageMarkers/Synthetic Image MarkerMaterial.mat
+  artifactKey: Guid(453d425e6fe3dcd4487f8280fe0c3131) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Museum/ImageMarkers/Synthetic Image MarkerMaterial.mat using Guid(453d425e6fe3dcd4487f8280fe0c3131) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd174433953dce88692a59f0e1a2579b1') in 0.088272 seconds 
+  Import took 0.105404 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000436 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Museum/ImageMarkers/Synthetic Image Marker (3)Material.mat
+  artifactKey: Guid(94ccbffd856a5d04293f9107333facde) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Museum/ImageMarkers/Synthetic Image Marker (3)Material.mat using Guid(94ccbffd856a5d04293f9107333facde) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c41df4c9793a3b177fba4c5659f9310b') in 0.053479 seconds 
+  Import took 0.068433 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000322 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Billboard/ImageMarkers/Synthetic Image MarkerMaterial.mat
+  artifactKey: Guid(5e09c990cb450cd47b8140f7dd2356e0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Billboard/ImageMarkers/Synthetic Image MarkerMaterial.mat using Guid(5e09c990cb450cd47b8140f7dd2356e0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '039bd1d9ef78380e4cf48b14c77a402b') in 0.058993 seconds 
+  Import took 0.072701 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000353 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Common/Materials/SimEnvironment_Wall.mat
+  artifactKey: Guid(e0de8d313ec600a4ab1b490e1e4bbb94) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Common/Materials/SimEnvironment_Wall.mat using Guid(e0de8d313ec600a4ab1b490e1e4bbb94) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ff173f4175b68646595a1b9bdc813ea8') in 0.049727 seconds 
+  Import took 0.065635 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000423 seconds.
+  path: Assets/UnityXRContent/MARS/SimulationEnvironments/Common/Materials/SimEnvironment_Accent.mat
+  artifactKey: Guid(10de758905d8c564e82855b14fff2e8e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/SimulationEnvironments/Common/Materials/SimEnvironment_Accent.mat using Guid(10de758905d8c564e82855b14fff2e8e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8af31e316b302ef9642af21db6f89a44') in 0.049180 seconds 
+  Import took 0.065505 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 349.557516 seconds.
+  path: Assets/UnityXRContent/MARS/Templates/Platformer/AnimatorController/UnitE_Playable.controller
+  artifactKey: Guid(491fa5ff044aed24695472d9e65e27c9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/Templates/Platformer/AnimatorController/UnitE_Playable.controller using Guid(491fa5ff044aed24695472d9e65e27c9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0ad80f33208ca5656e069d27ae63591d') in 0.114250 seconds 
+  Import took 0.128970 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 6.617692 seconds.
+  path: Assets/UnityXRContent/MARS/Templates/Platformer/AnimatorController/UnitE_Playable 1.controller
+  artifactKey: Guid(bd14fac478d82394c8025c6f9e9c3689) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/Templates/Platformer/AnimatorController/UnitE_Playable 1.controller using Guid(bd14fac478d82394c8025c6f9e9c3689) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '39215041ac6c8ee8ea50966dae7fc1aa') in 0.027772 seconds 
+  Import took 0.045761 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 17.237673 seconds.
+  path: Assets/UnityXRContent/MARS/Templates/Platformer/AnimatorController/Custom_Controller.controller
+  artifactKey: Guid(bd14fac478d82394c8025c6f9e9c3689) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/Templates/Platformer/AnimatorController/Custom_Controller.controller using Guid(bd14fac478d82394c8025c6f9e9c3689) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '76b200c4c188ef3634f86f66dd1efebe') in 0.033960 seconds 
+  Import took 0.052684 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 363.009710 seconds.
+  path: Assets/UnityXRContent/MARS/Templates/Platformer/Playable/UnitE_Animations.playable
+  artifactKey: Guid(3fc5f9d9fc7f1724cbcd4a5f4029e519) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/Templates/Platformer/Playable/UnitE_Animations.playable using Guid(3fc5f9d9fc7f1724cbcd4a5f4029e519) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8ab91ae4a5705fc7315f42582ca4d835') in 0.132199 seconds 
+  Import took 0.150264 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 3.042603 seconds.
+  path: Assets/UnityXRContent/MARS/Templates/Platformer/Scripts/AnimationEventActionFinished.cs
+  artifactKey: Guid(7fa1441daa03ca64eac5d2dc3717ddf4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/Templates/Platformer/Scripts/AnimationEventActionFinished.cs using Guid(7fa1441daa03ca64eac5d2dc3717ddf4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '36c6d0404ff9b52f3fcab14a9333cad4') in 0.071080 seconds 
+  Import took 0.085832 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.396592 seconds.
+  path: Assets/UnityXRContent/MARS/Templates/Platformer/AnimatorController
+  artifactKey: Guid(07ecaa6b631d0944caf9f31f642fe18f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/UnityXRContent/MARS/Templates/Platformer/AnimatorController using Guid(07ecaa6b631d0944caf9f31f642fe18f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'fd1a6617754ae62b37658f958f19cfe3') in 0.014165 seconds 
+  Import took 0.027566 seconds .
+
+AssetImportWorkerClient::OnTransportError - code=2 error=End of file
